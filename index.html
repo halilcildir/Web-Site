@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halil Çıldır | Kişisel Web Sitesi</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+    <!-- Üst Menü (Navbar) -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-warning" href="#">Halil Çıldır</a>
+            <div class="navbar-nav ms-auto flex-row gap-3">
+                <a class="nav-link text-white" href="#hakkimda">Hakkımda</a>
+                <a class="nav-link text-white" href="#yetenekler">Yetenekler</a>
+                <a class="nav-link text-white" href="#projeler">Projeler</a>
+                <a class="nav-link text-white" href="#iletisim">İletişim</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Giriş Alanı (Hero) -->
+    <header class="bg-dark text-white py-5 border-bottom border-warning border-4">
+        <div class="container py-5 text-center">
+            <span class="badge bg-warning text-dark fs-6 mb-3 px-3 py-2">Bilgisayar Programcılığı 1. Sınıf Öğrencisi</span>
+            <h1 class="display-4 fw-bold mb-3">Merhaba, Ben Halil Çıldır</h1>
+            <p class="lead text-secondary col-lg-8 mx-auto mb-4">
+                Web tasarım temelleri ve programlama mantığı üzerine kendimi geliştiren bir Bilgisayar Programcılığı öğrencisiyim.
+            </p>
+            <div class="d-flex justify-content-center gap-3">
+                <a href="#projeler" class="btn btn-warning btn-lg fw-semibold px-4">Çalışmalarımı Gör</a>
+                <a href="#iletisim" class="btn btn-outline-light btn-lg px-4">İletişime Geç</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hakkımda Bölümü -->
+    <section id="hakkimda" class="py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card border-0 shadow-sm p-4">
+                        <div class="card-body">
+                            <h2 class="fw-bold border-bottom border-warning border-3 pb-2 mb-4 d-inline-block">Hakkımda</h2>
+                            <p class="fs-5 text-secondary">
+                                Merhaba! Ben <strong>Halil Çıldır</strong>. Burdur Mehmet Akif Ersoy Üniversitesi (MAKÜ) Ağlasun Meslek Yüksekokulu <strong>Bilgisayar Programcılığı</strong> 1. sınıf öğrencisiyim.
+                            </p>
+                            <p class="text-secondary mb-0">
+                                Üniversite eğitimimle birlikte web teknolojilerinin temellerini öğrenmeye başladım. HTML5, CSS3, Flexbox ve Bootstrap 5 kullanarak sade ve mobil uyumlu web sayfaları tasarlıyorum.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Yetenekler Bölümü (1. Sınıf Seviyesi) -->
+    <section id="yetenekler" class="py-5 bg-white border-top border-bottom">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Öğrendiğim Teknolojiler</h2>
+                <p class="text-muted">1. sınıf eğitimim süresince temellerini öğrendiğim konular</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="p-3 border rounded bg-light">
+                        <div class="d-flex justify-content-between mb-1">
+                            <span class="fw-bold">HTML5 Temelleri</span>
+                            <span class="badge bg-dark">Temel Seviye</span>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar bg-warning text-dark fw-bold w-75">HTML5</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="p-3 border rounded bg-light">
+                        <div class="d-flex justify-content-between mb-1">
+                            <span class="fw-bold">CSS3 &amp; Flexbox</span>
+                            <span class="badge bg-dark">Başlangıç</span>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar bg-dark w-50">CSS3</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="p-3 border rounded bg-light">
+                        <div class="d-flex justify-content-between mb-1">
+                            <span class="fw-bold">Bootstrap 5</span>
+                            <span class="badge bg-dark">Başlangıç</span>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar bg-warning text-dark fw-bold w-50">Bootstrap 5</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="p-3 border rounded bg-light">
+                        <div class="d-flex justify-content-between mb-1">
+                            <span class="fw-bold">Algoritma ve Programlama Mantığı</span>
+                            <span class="badge bg-dark">Giriş</span>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar bg-dark w-50">Algoritma</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projeler Bölümü (1. Sınıf Ders Ödevleri) -->
+    <section id="projeler" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Çalışmalarım &amp; Ödevlerim</h2>
+                <p class="text-muted">Ders kapsamında yaptığım temel uygulamalar</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-header bg-warning fw-bold">Web Tasarım</div>
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Flexbox Blog Sitesi</h5>
+                            <p class="card-text text-secondary">İki sütunlu yapı, üst menü ve kart düzeni kullanılarak hazırlanmış temel blog sayfası uygulaması.</p>
+                        </div>
+                        <div class="card-footer bg-white border-0 pb-3">
+                            <span class="badge bg-secondary">HTML</span>
+                            <span class="badge bg-secondary">Flexbox</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-header bg-dark text-warning fw-bold">Frontend</div>
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Kişisel Tanıtım Sayfası</h5>
+                            <p class="card-text text-secondary">Sadece HTML5 ve Bootstrap 5 sınıfları kullanılarak oluşturulan tek sayfalık kişisel web sitesi.</p>
+                        </div>
+                        <div class="card-footer bg-white border-0 pb-3">
+                            <span class="badge bg-secondary">HTML5</span>
+                            <span class="badge bg-secondary">Bootstrap 5</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-header bg-warning fw-bold">Programlama</div>
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Algoritma &amp; Akış Şemaları</h5>
+                            <p class="card-text text-secondary">1. sınıf programlama dersi kapsamında çözülen temel karar yapıları ve döngü alıştırmaları.</p>
+                        </div>
+                        <div class="card-footer bg-white border-0 pb-3">
+                            <span class="badge bg-secondary">Algoritma</span>
+                            <span class="badge bg-secondary">Temel Kodlama</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- İletişim Bölümü -->
+    <section id="iletisim" class="py-5 bg-dark text-white">
+        <div class="container">
+            <div class="row justify-content-center text-center">
+                <div class="col-lg-6">
+                    <h2 class="fw-bold text-warning mb-3">İletişim</h2>
+                    <p class="text-secondary mb-4">Ödevler veya projeler hakkında iletişime geçmek için e-posta adresimi kullanabilirsiniz.</p>
+                    <div class="alert alert-warning fw-bold fs-5 mb-4">
+                        E-Posta: <a href="mailto:hcldr49@gmail.com" class="text-dark text-decoration-none">hcldr49@gmail.com</a>
+                    </div>
+                    <p class="small text-secondary mb-0">Ağlasun MYO - Bilgisayar Programcılığı | Burdur</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Alt Bilgi (Footer) -->
+    <footer class="bg-black text-secondary text-center py-3">
+        <div class="container">
+            <small>&copy; 2026 Halil Çıldır - Tüm Hakları Saklıdır.</small>
+        </div>
+    </footer>
+
+</body>
+
+</html>
+
